@@ -1,0 +1,16 @@
+# Virtual environment
+tts-env/
+
+# Python cache
+__pycache__/
+
+# Audio files
+*.wav
+*.mp3
+
+# Model files
+*.pt
+*.ckpt
+
+# Environment variables
+.env
