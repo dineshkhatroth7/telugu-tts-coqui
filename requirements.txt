@@ -1,8 +1,6 @@
-TTS
 torch
 torchaudio
-fastapi
-uvicorn
-librosa
+TTS
 soundfile
-numpy
+sounddevice
+gradio
